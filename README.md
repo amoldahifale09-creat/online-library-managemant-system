@@ -10,4 +10,3 @@ given the
 when search for the book
 then matching book  should be accepted
 
-library
