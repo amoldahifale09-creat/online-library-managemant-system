@@ -10,11 +10,10 @@ Requirements are clear
 
 Acceptance criteria are available:
 
-Search functionality is available 
-Search functionality is already done
-task functionality works
-search  functionality is 
-search by title work
-search by author name
-matching result are display 
-no critical bug is remain 
+Search functionality is available.
+Search functionality is already done.
+task functionality works.
+search by title work.
+search by author name.
+matching result are display. 
+no critical bug is remain.
